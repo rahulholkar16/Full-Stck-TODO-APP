@@ -12,7 +12,7 @@ signupBtn.addEventListener('click', async () => {
         password: signupPassword.value
     };
 
-    const response = await fetch("http://localhost:3000/sign-up", {
+    const response = await fetch("/sign-up", {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
@@ -36,7 +36,7 @@ signinBtn.addEventListener('click', async () => {
         password: signinPassword.value
     };
 
-    const response = await fetch('http://localhost:3000/sign-in', {
+    const response = await fetch('/sign-in', {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
