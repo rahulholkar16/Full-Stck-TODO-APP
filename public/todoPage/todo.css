@@ -1,0 +1,208 @@
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* --- Global Styles / Root Variables --- */
+:root {
+    --background-color: #121212;
+    --surface-color: #1e1e1e;
+    --primary-text-color: #e0e0e0;
+    --secondary-text-color: #b3b3b3;
+    --primary-accent-color: #6a11cb;
+    --secondary-accent-color: #2575fc;
+    --delete-color: #cf6679;
+    --delete-hover-color: #b00020;
+    --edit-save-color: #03dac6;
+    --edit-save-hover-color: #018786;
+    --border-color: #333333;
+}
+
+/* --- Body and Main Container --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--primary-text-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.todo-container {
+    background-color: var(--surface-color);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 600px;
+}
+
+/* --- Heading --- */
+h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary-text-color);
+}
+
+/* --- Input Form --- */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#task-input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 2px solid var(--border-color);
+    background-color: var(--background-color);
+    color: var(--primary-text-color);
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+#task-input:focus {
+    outline: none;
+    border-color: var(--primary-accent-color);
+}
+
+#add-btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: 500;
+    background: linear-gradient(45deg, var(--primary-accent-color), var(--secondary-accent-color));
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#add-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* --- Task List --- */
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--background-color);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    transition: background-color 0.3s ease;
+}
+
+.task-item:hover {
+    background-color: #2a2a2a;
+}
+
+.task-item span {
+    flex-grow: 1;
+    margin-right: 15px;
+    font-size: 1.1rem;
+}
+
+/* --- Task Buttons (Edit, Delete, Save) --- */
+.task-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.task-buttons button {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.task-buttons .edit-btn {
+    background-color: var(--edit-save-color);
+}
+
+.task-buttons .edit-btn:hover {
+    background-color: var(--edit-save-hover-color);
+    transform: scale(1.05);
+}
+
+.task-buttons .delete-btn {
+    background-color: var(--delete-color);
+}
+
+.task-buttons .delete-btn:hover {
+    background-color: var(--delete-hover-color);
+    transform: scale(1.05);
+}
+
+.task-buttons .save-btn {
+    display: none;
+    background-color: var(--primary-accent-color);
+}
+
+.task-buttons .save-btn:hover {
+    background-color: var(--secondary-accent-color);
+    transform: scale(1.05);
+}
+
+/* NAVBAR */
+
+.navbar-section{
+    margin: 0 auto;
+}
+
+.navbar{
+    background-color: var(--surface-color);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    min-width: 450px;
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-height: 50px;
+    padding: 10px;
+}
+
+span{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.user{
+    width: 35px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    background-color: #2575fc;
+    height: 40px;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
