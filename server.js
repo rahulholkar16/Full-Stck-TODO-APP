@@ -3,10 +3,10 @@ import jwt from "jsonwebtoken";
 import path from "path";
 import { fileURLToPath } from 'url';
 import cookieParser from "cookie-parser";
+import 'dotenv/config';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const port = 3000;
 const JWT_SECRET = "hgasu3e7y7rfjbcaw4y@^@&*hu84";
 const app = express();
 
@@ -126,6 +126,6 @@ app.delete('/delete/:id', auth, (req, res) => {
 });
 
 // ------------------- SERVER -------------------
-app.listen(port, () => {
-    console.log("Server start at:", port);
+app.listen(process.env.PORT, () => {
+    console.log("Server start at:", process.env.PORT);
 });
